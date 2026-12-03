@@ -6,7 +6,7 @@
 /*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/16 09:32:14 by lgervet           #+#    #+#             */
-/*   Updated: 2026/11/13 15:14:53 by lgervet          ###   ########.fr       */
+/*   Updated: 2026/12/03 14:00:39 by lgervet          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,6 +61,7 @@ static char	*parse_value(t_game *g, int el, char *rest)
 ** Verifie la presence des 6 elements du header .cub
 ** Utilise bitmask `found` pour verifier duplicates/missings
 ** Si tout y est: found = 111111 = 63 (valeur de la const ALL_ELEMS)
+** Note: `ft_strchr(line, '\r')` = identifier un fichier enregistre en CRLF
 */
 char	*parse_element(t_game *g, char *line)
 {
