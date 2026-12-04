@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   column.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: achavier <achavier@student.42.fr>          +#+  +:+       +#+        */
+/*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 17:45:11 by achavier          #+#    #+#             */
-/*   Updated: 2026/10/26 14:08:33 by achavier         ###   ########.fr       */
+/*   Updated: 2026/12/04 15:06:46 by lgervet          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,9 +25,7 @@ static void	col_bounds(t_col *c, double perp)
 		c->end = WIN_H - 1;
 }
 
-/* wall_x = ou le rayon touche le mur, dans [0, 1). Retournement (7.9) pour
-** lire la texture de gauche a droite vu du joueur (inverse de lodev, car
-** ici y va vers le Sud). tex_pos != 0 quand le mur depasse l'ecran */
+// determination de la colonne a render loser
 static void	col_texture(t_game *g, t_ray *r, t_col *c)
 {
 	double	wall_x;

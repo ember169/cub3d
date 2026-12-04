@@ -1,5 +1,5 @@
 NAME		:= cub3D
-CC			:= cc 
+CC			:= cc
 CFLAGS		:= -Wall -Wextra -Werror -std=gnu17
 
 MLXPATH		:= libs/mlx
@@ -62,7 +62,5 @@ fclean: clean
 	$(MAKE) -C $(LIBPATH) fclean
 
 re: fclean all
-
-# bonus:
 
 .PHONY: all clean fclean re

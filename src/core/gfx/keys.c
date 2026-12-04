@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   keys.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: achavier <achavier@student.42.fr>          +#+  +:+       +#+        */
+/*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 09:17:33 by achavier          #+#    #+#             */
-/*   Updated: 2026/10/27 16:55:21 by achavier         ###   ########.fr       */
+/*   Updated: 2026/12/04 14:40:30 by lgervet          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,6 @@ static int	key_index(int keysym)
 	return (-1);
 }
 
-/* On ne bouge pas ici : on note l'etat, game_loop fait le mouvement */
 int	on_key_press(int keysym, t_game *g)
 {
 	int	i;
@@ -52,7 +51,6 @@ int	on_key_release(int keysym, t_game *g)
 	return (0);
 }
 
-/* Alt+Tab en tenant une touche : le KeyRelease part vers l'autre fenetre */
 int	on_focus_out(t_game *g)
 {
 	int	i;

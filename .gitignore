@@ -1,12 +1,12 @@
 obj/
 cub3D
 cub3D_bonus
-mlx/obj/
-mlx/libmlx*.a
-mlx/Makefile.gen
-mlx/test/Makefile.gen
-mlx/test/mlx-test
-mlx/test/*.o
+libs/mlx/obj/
+libs/mlx/libmlx*.a
+libs/mlx/Makefile.gen
+libs/mlx/test/Makefile.gen
+libs/mlx/test/mlx-test
+libs/mlx/test/*.o
 
 # Prerequisites
 *.d
@@ -64,3 +64,9 @@ dkms.conf
 # debug information files
 *.dwo
 maps/invalid/i_noperm.cub
+
+# Binaires et logs des tests unitaires
+tests/unit/test_*
+!tests/unit/test_*.c
+tests/unit/xkey
+tests/unit/j1_logs/

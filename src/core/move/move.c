@@ -3,16 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   move.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: v <v@student.42.fr>                        +#+  +:+       +#+        */
+/*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/27 10:15:42 by lgervet           #+#    #+#             */
-/*   Updated: 2026/12/04 09:35:38 by v                ###   ########.fr       */
+/*   Updated: 2026/12/04 14:46:13 by lgervet          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "cub3d.h"
 
-// formule de matrice de rotation: newX = X cos(a) - Y sin(a) || newY = X sin(a) + Y cos(a)
+// formule de matrice de rotation: 
+// newX = X cos(a) - Y sin(a) || newY = X sin(a) + Y cos(a)
 void	rotate_player(t_player *p, double a)
 {
 	double	c;

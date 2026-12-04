@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   read_line.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: v <v@student.42.fr>                        +#+  +:+       +#+        */
+/*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 17:08:23 by lgervet           #+#    #+#             */
-/*   Updated: 2026/12/04 10:39:20 by v                ###   ########.fr       */
+/*   Updated: 2026/12/04 14:55:30 by lgervet          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ int	is_blank(char *line)
 	return (*line == '\0');
 }
 
-//agrandit le tableau a chaque call
+// agrandit le tableau a chaque call
 static int	tab_push(char ***tab, char *line)
 {
 	char	**new;
@@ -63,7 +63,7 @@ static void	push_all_lines(int fd, char ***tab, int *err)
 /*
 	lit TOUT le fichier dans g->sc.lines
 	(tableau de chaînes, sans '\n', lignes vides conservées)
-	(parce que gnagnagna pas de split vu que on veut des lignes vide mais pas trop)
+	(psk gnagnagna pas de split vu que on veut des lignes vide mais pas trop)
 */
 char	**read_lines(char *path, int *err)
 {

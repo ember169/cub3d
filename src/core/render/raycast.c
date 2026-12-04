@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   raycast.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: achavier <achavier@student.42.fr>          +#+  +:+       +#+        */
+/*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 15:22:38 by achavier          #+#    #+#             */
-/*   Updated: 2026/10/28 19:14:52 by achavier         ###   ########.fr       */
+/*   Updated: 2026/12/04 15:15:40 by lgervet          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,8 +37,6 @@ static void	init_step(t_ray *r, t_vec pos)
 	}
 }
 
-/* Le plus petit side = la prochaine ligne franchie ; on visite donc
-** chaque case traversee, sans jamais sauter un coin de mur */
 void	run_dda(t_game *g, t_ray *r)
 {
 	r->hit_side = 0;

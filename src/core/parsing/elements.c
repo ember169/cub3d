@@ -6,18 +6,11 @@
 /*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/16 09:32:14 by lgervet           #+#    #+#             */
-/*   Updated: 2026/12/03 14:00:39 by lgervet          ###   ########.fr       */
+/*   Updated: 2026/12/04 14:50:09 by lgervet          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "cub3d.h"
-
-/*
-** P2 - Dispatch des elements (NO SO WE EA F C)
-**
-** found = masque de bits : bit n = element n vu (ordre de t_elem)
-**   doublon : found & (1 << el)      tout present : found == ALL_ELEMS
-*/
 
 /*
 **	Verifie si word est un des 6 elements attendu en header de map.cub

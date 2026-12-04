@@ -3,16 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   gfx_init.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: achavier <achavier@student.42.fr>          +#+  +:+       +#+        */
+/*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 11:08:54 by achavier          #+#    #+#             */
-/*   Updated: 2026/10/25 15:36:42 by achavier         ###   ########.fr       */
+/*   Updated: 2026/12/04 14:40:12 by lgervet          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "cub3d.h"
 
-/* Chaque texture garde sa propre taille : ne pas supposer 64x64 */
 static void	load_texture(t_game *g, int i)
 {
 	t_img	*t;
@@ -24,7 +23,6 @@ static void	load_texture(t_game *g, int i)
 	t->addr = mlx_get_data_addr(t->ptr, &t->bpp, &t->line_len, &t->endian);
 }
 
-/* Textures avant la fenetre : une texture invalide ne fait rien clignoter */
 void	gfx_init(t_game *g)
 {
 	int	i;

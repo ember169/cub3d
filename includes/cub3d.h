@@ -6,7 +6,7 @@
 /*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/30 13:23:46 by lgervet           #+#    #+#             */
-/*   Updated: 2026/11/01 17:42:18 by lgervet          ###   ########.fr       */
+/*   Updated: 2026/12/04 14:39:35 by lgervet          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -163,13 +163,13 @@ typedef struct s_game
 	void		(*ext_free)(struct s_game *g);
 }	t_game;
 
-/* E - sortie et memoire */
+/* sortie et memoire */
 void	exit_game(t_game *g, int status, char *msg);
 void	free_tab(char **tab);
 void	free_scene(t_scene *sc);
 void	destroy_gfx(t_game *g);
 
-/* P - parsing : un char * renvoye = message E_* (NULL = OK), jamais alloue */
+/* parsing : un char * renvoye = message E_* (NULL = OK), jamais alloue */
 void	parse_scene(t_game *g, char *path);
 int		check_extension(char *path, char *ext);
 int		check_readable_file(char *path);
@@ -189,7 +189,7 @@ int		is_walkable(char c);
 int		is_solid(t_game *g, int x, int y);
 t_img	*select_texture(t_game *g, t_ray *r);
 
-/* G - MiniLibX */
+/* miniLibX */
 void	gfx_init(t_game *g);
 void	put_pixel(t_img *img, int x, int y, int color);
 int		get_texel(t_img *tex, int x, int y);
@@ -200,13 +200,13 @@ int		on_close(t_game *g);
 int		on_focus_out(t_game *g);
 int		game_loop(t_game *g);
 
-/* R - raycasting et rendu */
+/* raycasting et rendu */
 void	render_frame(t_game *g);
 void	cast_ray(t_game *g, int x, t_ray *r);
 void	run_dda(t_game *g, t_ray *r);
 void	draw_column(t_game *g, t_ray *r, int x);
 
-/* M - deplacements */
+/* deplacements */
 double	now_seconds(void);
 void	update_player(t_game *g, double dt);
 void	rotate_player(t_player *p, double angle);

@@ -3,16 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   pixel.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: achavier <achavier@student.42.fr>          +#+  +:+       +#+        */
+/*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 16:53:27 by achavier          #+#    #+#             */
-/*   Updated: 2026/10/21 18:04:15 by achavier         ###   ########.fr       */
+/*   Updated: 2026/12/04 14:48:47 by lgervet          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "cub3d.h"
 
-/* line_len (octets par ligne) peut depasser w * 4 : ne jamais le recalculer */
 void	put_pixel(t_img *img, int x, int y, int color)
 {
 	char	*dst;
@@ -23,7 +22,6 @@ void	put_pixel(t_img *img, int x, int y, int color)
 	*(unsigned int *)dst = color;
 }
 
-/* Clamp : tex_x peut valoir w quand wall_x arrondit a 1.0 */
 int	get_texel(t_img *tex, int x, int y)
 {
 	char	*src;

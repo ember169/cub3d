@@ -3,17 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   frame.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: achavier <achavier@student.42.fr>          +#+  +:+       +#+        */
+/*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/25 16:31:24 by achavier          #+#    #+#             */
-/*   Updated: 2026/10/31 11:47:09 by achavier         ###   ########.fr       */
+/*   Updated: 2026/12/04 15:10:39 by lgervet          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "cub3d.h"
 
-/* Dessine dans g->frame sans l'afficher : game_loop fait le put_image
-** (en bonus, sprites et minimap s'intercalent entre les deux) */
+/* Dessine dans g->frame sans l'afficher psk game_loop fait le put_image */
 void	render_frame(t_game *g)
 {
 	t_ray	r;
