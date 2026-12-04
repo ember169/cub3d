@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   move.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
+/*   By: v <v@student.42.fr>                        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/27 10:15:42 by lgervet           #+#    #+#             */
-/*   Updated: 2026/10/31 15:28:44 by lgervet          ###   ########.fr       */
+/*   Updated: 2026/12/04 09:35:38 by v                ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "cub3d.h"
 
-/* Rotation 2D de dir ET plane ; old garde dir.x avant qu'il soit ecrase */
+// formule de matrice de rotation: newX = X cos(a) - Y sin(a) || newY = X sin(a) + Y cos(a)
 void	rotate_player(t_player *p, double a)
 {
 	double	c;
@@ -29,7 +29,7 @@ void	rotate_player(t_player *p, double a)
 	p->plane.y = old * s + p->plane.y * c;
 }
 
-/* Somme des directions demandees ; droite = dir tourne de +90 : (-dy, dx) */
+// Somme des directions demandees ; droite = dir tourne de +90 : (-dy, dx)
 static t_vec	input_dir(t_game *g)
 {
 	t_vec	mv;
@@ -41,7 +41,7 @@ static t_vec	input_dir(t_game *g)
 	return (mv);
 }
 
-/* Rotation puis deplacement normalise : W+D pas plus rapide que W */
+// roatation joueur puis noramalisation si double input
 void	update_player(t_game *g, double dt)
 {
 	t_vec	mv;

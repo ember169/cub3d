@@ -3,17 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   loop.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: achavier <achavier@student.42.fr>          +#+  +:+       +#+        */
+/*   By: v <v@student.42.fr>                        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 10:35:18 by achavier          #+#    #+#             */
-/*   Updated: 2026/10/30 09:18:37 by achavier         ###   ########.fr       */
+/*   Updated: 2026/12/04 09:33:32 by v                ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "cub3d.h"
 
-/* Redessine a chaque tour : l'image revient seule apres minimisation.
-** dt plafonne : une frame tres lente (valgrind) ne traverse pas un mur */
+// le dt est call chaque frame donc "s'adapte" au frame rate
+// caper a MAX_DT pour eviter le tunneling 
 int	game_loop(t_game *g)
 {
 	double	t;

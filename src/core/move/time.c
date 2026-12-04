@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   time.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
+/*   By: v <v@student.42.fr>                        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/26 14:56:31 by lgervet           #+#    #+#             */
-/*   Updated: 2026/10/30 11:09:23 by lgervet          ###   ########.fr       */
+/*   Updated: 2026/12/04 09:33:36 by v                ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "cub3d.h"
 
-/* Secondes depuis l'epoch, en double : tv_usec / 1000000.0 (pas d'entier) */
+// sec depuis epoch, / x.0 (eviter div d'entier)
 double	now_seconds(void)
 {
 	struct timeval	tv;

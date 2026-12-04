@@ -3,26 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   color.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
+/*   By: v <v@student.42.fr>                        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/16 10:04:37 by lgervet           #+#    #+#             */
-/*   Updated: 2026/10/23 16:28:19 by lgervet          ###   ########.fr       */
+/*   Updated: 2026/12/04 09:56:07 by v                ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "cub3d.h"
 
-/*
-** P4 - Couleurs : " 220, 100 ,0" -> 0x00DC6400. Aucune allocation.
-**
-** Automate lu une seule fois, de gauche a droite :
-**   espaces* chiffres+ espaces* ',' espaces* chiffres+ espaces* ','
-**   espaces* chiffres+ espaces* fin
-**
-** Pas de ft_atoi (accepte '+', '-', deborde) ni de ft_split (fusionne les ',').
-*/
-
-/* Lit "espaces nombre espaces" ; refuse > 255 PENDANT la lecture */
+// atoi caper a 255 (0xFF) avec err en retour, '+' '-' pas accepeter
 static int	read_component(char *s, int *i, int *val)
 {
 	int	nb;
@@ -46,7 +36,7 @@ static int	read_component(char *s, int *i, int *val)
 	return (0);
 }
 
-/* 0 = OK (*out = 0x00RRGGBB), 1 = erreur */
+//*out = 0x00RRGGBB)
 int	parse_rgb(char *s, int *out)
 {
 	int	i;

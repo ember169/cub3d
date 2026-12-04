@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   read_line.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
+/*   By: v <v@student.42.fr>                        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 17:08:23 by lgervet           #+#    #+#             */
-/*   Updated: 2026/10/22 10:19:36 by lgervet          ###   ########.fr       */
+/*   Updated: 2026/12/04 10:39:20 by v                ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,7 @@ int	is_blank(char *line)
 	return (*line == '\0');
 }
 
+//agrandit le tableau a chaque call
 static int	tab_push(char ***tab, char *line)
 {
 	char	**new;
@@ -38,10 +39,7 @@ static int	tab_push(char ***tab, char *line)
 	return (0);
 }
 
-/*
-	Lit jusqu'a NULL meme apres une erreur : le stash statique de gnl est
-	ainsi toujours vide en sortie (pas de "still reachable").
-*/
+// si err alloc gnl continue pour vides sa static
 static void	push_all_lines(int fd, char ***tab, int *err)
 {
 	char	*line;
@@ -65,6 +63,7 @@ static void	push_all_lines(int fd, char ***tab, int *err)
 /*
 	lit TOUT le fichier dans g->sc.lines
 	(tableau de chaînes, sans '\n', lignes vides conservées)
+	(parce que gnagnagna pas de split vu que on veut des lignes vide mais pas trop)
 */
 char	**read_lines(char *path, int *err)
 {

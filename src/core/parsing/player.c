@@ -3,22 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   player.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: lgervet <42@leogervet.com>                 +#+  +:+       +#+        */
+/*   By: v <v@student.42.fr>                        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 11:23:47 by lgervet           #+#    #+#             */
-/*   Updated: 2026/10/29 15:41:55 by lgervet          ###   ########.fr       */
+/*   Updated: 2026/12/04 09:34:25 by v                ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "cub3d.h"
 
-/*
-** Initialisation du cone de vision:
-**	- dir: sens du regard
-**	- plane: perpendiculaire a dir, represente la width de la fenetre
-**	- FOV: determine l'angle du cone de vision. 0.66 car c'est a peu pres le 
-**	champs humain: (FOV = 2 * atan(plane / dir) = 2 * atan(0.66) ≈ 66.8°)
-*/
+// choix dir de depart plus calcul de plane par la tangeante du FOV voulu
 static void	set_dir(t_player *p, char c)
 {
 	p->dir.x = 0;
